@@ -1,0 +1,29 @@
+[Subagent Task]: 
+Kamu BUILDER make.fun, bangun SATU entry lokal saja. JANGAN submit, JANGAN bundle, JANGAN buat repo GitHub (sedang 403 secondary rate limit; koordinator yang buat repo nanti).
+
+Bounty: My Houseplant Died, slug u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1
+Entry e3 judul: One-Star Resort Review
+Teks entry PERSIS (104 karakter, satu kalimat):
+Consider this my review of the all-inclusive resort: no water, no shade, and the staff left the country.
+Dir entry BARU: ~/workspace/makefun/houseplant-e3-r3-q3w6/
+Nama repo nanti (untuk badge README): houseplant-resort-e3-q3w6
+
+Langkah wajib berurutan:
+1. Download kit FRESH: curl -L https://make.fun/c/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1/kit -o /tmp/houseplant-e3r3-kit.tgz lalu ekstrak ke ~/workspace/makefun/houseplant-e3-r3-q3w6-kit/ (mkdir -p dulu), hapus tarball sesudah ekstrak. Cari CLI: find ~/workspace/makefun/houseplant-e3-r3-q3w6-kit -name makefun.mjs (path-nya bisa bersarang di subfolder <slug>-kit/cli/ atau langsung cli/).
+2. mkdir dir entry kosong, cd ke sana, init PERTAMA sebelum file apa pun, output dialihkan: node <cli>/makefun.mjs init --license MIT --keypair ~/workspace/makefun/makefun-keypair.json > /tmp/houseplant-e3r3-init.log 2>&1; echo INIT_DONE; test -f .makefun/freshness.json && echo FRESHNESS_OK
+   Jangan tampilkan isi log init. Kalau hasil tool mana pun kena flag execution-risk sistem: BERHENTI total, laporkan, jangan sentuh dir itu lagi.
+3. Tulis main.py: stdlib saja (os, pathlib), docstring unik substansial 30+ baris tentang entry ini (tulis sendiri, jangan salin dari mana pun), konstanta ENTRY = teks persis di atas, dan main() PERSIS pola ini:
+def main() -> None:
+    output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    output_dir.mkdir(parents=True, exist_ok=True)
+    (output_dir / "entry.txt").write_text(ENTRY + "\n", encoding="utf-8")
+   plus if __name__ == "__main__": main()
+4. Tulis README.md: judul "# One-Star Resort Review", link bounty https://make.fun/c/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1 dan 3 badge live ter-link ke halaman bounty persis format:
+[![make.fun](https://make.fun/badge/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1.svg)](https://make.fun/c/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1)
+[![rank](https://make.fun/badge/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1/shincanx/houseplant-resort-e3-q3w6/rank.svg)](https://make.fun/c/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1)
+[![reward](https://make.fun/badge/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1/shincanx/houseplant-resort-e3-q3w6/reward.svg)](https://make.fun/c/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1)
+5. Tulis prompt.txt berisi instruksi tugas ini VERBATIM (seluruh pesan ini persis).
+6. Run: MAKEFUN_OUTPUT_DIR=/tmp/houseplant-e3r3-out python3 main.py lalu verifikasi entry.txt persis teks + newline, 105 byte (wc -c). Output exec seminimal mungkin, jangan ls -la / git status / git log.
+7. EDIT main.py: revisi nyata docstring (tambah/ubah beberapa baris), lalu run ulang dan verifikasi lagi sama.
+8. git add -A dan git commit (output dialihkan ke /tmp log, echo COMMIT_DONE), lalu git rev-parse HEAD.
+9. Laporkan: dir, path CLI kit persis, FRESHNESS_OK atau tidak, commit SHA, verifikasi entry. JANGAN create-repo/push/about/submit/bundle. Jangan baca direktori entry lain.
